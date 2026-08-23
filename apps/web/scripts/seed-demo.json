@@ -1,0 +1,33 @@
+{
+  "demoVendors": [
+    {
+      "id": "vendor-grocer-1",
+      "name": "Green Basket Grocers",
+      "type": "GROCERY",
+      "location": { "lat": 5.6037, "lng": -0.1870 },
+      "address": "Accra Central Market"
+    },
+    {
+      "id": "vendor-food-1",
+      "name": "Mama's Kitchen",
+      "type": "RESTAURANT",
+      "location": { "lat": 5.6148, "lng": -0.2050 },
+      "address": "Osu"
+    },
+    {
+      "id": "vendor-pharm-1",
+      "name": "Accra Pharmacy",
+      "type": "PHARMACY",
+      "location": { "lat": 5.6119, "lng": -0.2010 },
+      "address": "Airport City"
+    }
+  ],
+  "demoProducts": [
+    { "id": "prod-1", "vendorId": "vendor-grocer-1", "name": "Bananas (1kg)", "priceGhs": 7.5 },
+    { "id": "prod-2", "vendorId": "vendor-food-1", "name": "Jollof Rice (Regular)", "priceGhs": 25 },
+    { "id": "prod-3", "vendorId": "vendor-pharm-1", "name": "Paracetamol 500mg (10 tabs)", "priceGhs": 5 }
+  ],
+  "demoRiders": [
+    { "id": "rider-1", "name": "Kofi Rider", "vehicle": "Motorbike", "rating": 4.8 }
+  ]
+}

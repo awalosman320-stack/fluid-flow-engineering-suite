@@ -1,38 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Virtual environments
-.venv/
-venv/
-env/
-ENV/
-
-# Environment variables and secrets
+.next
+node_modules
 .env
-.env.*
-*.env
-
-# Streamlit secrets
-.streamlit/secrets.toml
-
-# API keys / credentials
-secrets/
-credentials/
-*.key
-
-# IDE
-.vscode/
-.idea/
-
-# OS files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/dist
 .DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
+coverage
+.vscode
